@@ -5,4 +5,5 @@ import {
 
 export default [
     route("/", "routes/home.tsx"),
+    route("/natal", "routes/Natal.tsx"),
 ] satisfies RouteConfig;

@@ -61,12 +61,14 @@ export function Hero() {
                         className="w-full max-w-xl object-contain h-auto opacity-90"
                     />
 
-                    <Button
-                        className=""
-                        href="https://t.me/astrodreamw"
-                    >
-                        Telegram канал
-                    </Button>
+                    <div className="flex justify-end me-10">
+                        <Button
+                            className=""
+                            href="https://t.me/astrodreamw"
+                        >
+                            Telegram канал
+                        </Button>
+                    </div>
                 </motion.div>
 
                 {/* Правая часть: Новости (30%) */}

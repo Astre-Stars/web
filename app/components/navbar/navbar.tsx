@@ -2,8 +2,7 @@ import { useState } from "react";
 import { NavLink, Link } from "react-router";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-    Menu, X, Bell, User, LogOut,
-    LayoutDashboard, Users, FolderKanban, Calendar
+    Menu, X, Bell, User, LogOut
 } from "lucide-react";
 import logoWhite from "./logo.png";
 
